@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechPC - Montagem e Manutenção de Computadores</title>
+    <link rel="stylesheet" href="estilo.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <!-- Cabeçalho e Menu de Navegação -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <h1>🖥️ TechPC</h1>
+                <p>Montagem & Manutenção de Computadores</p>
+            </div>
+            <nav class="nav-menu">
+                <ul>
+                    <li><a href="#" class="tab-link active" data-tab="home">Home</a></li>
+                    <li><a href="#" class="tab-link" data-tab="empresa">Empresa</a></li>
+                    <li><a href="#" class="tab-link" data-tab="quem-somos">Quem Somos</a></li>
+                    <li><a href="#" class="tab-link" data-tab="clientes">Clientes</a></li>
+                    <li><a href="#" class="tab-link" data-tab="trabalhe">Trabalhe Conosco</a></li>
+                    <li><a href="#" class="tab-link" data-tab="contato">Fale Conosco</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Conteúdo Principal -->
+    <main class="main-content">
+        <!-- Home -->
+        <section class="tab-content active" id="home">
+            <div class="container">
+                <h2>Bem-vindo à TechPC</h2>
+                <p class="intro-text">Especialistas em montagem, manutenção e upgrades de computadores com mais de 10 anos de experiência no mercado.</p>
+                
+                <!-- Galeria com Animação jQuery -->
+                <div class="galeria-section">
+                    <h3>Nossos Serviços</h3>
+                    <div class="galeria">
+                        <div class="galeria-item">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%234CAF50' width='300' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EMontagem%3C/text%3E%3C/svg%3E" alt="Montagem">
+                            <p>Montagem de PCs Gaming e Profissionais</p>
+                        </div>
+                        <div class="galeria-item">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%232196F3' width='300' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EManutenção%3C/text%3E%3C/svg%3E" alt="Manutenção">
+                            <p>Manutenção Preventiva e Corretiva</p>
+                        </div>
+                        <div class="galeria-item">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%23FF9800' width='300' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EUpgrade%3C/text%3E%3C/svg%3E" alt="Upgrade">
+                            <p>Upgrades de Hardware</p>
+                        </div>
+                        <div class="galeria-item">
+                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 200'%3E%3Crect fill='%23F44336' width='300' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='24' font-weight='bold'%3EConsultoria%3C/text%3E%3C/svg%3E" alt="Consultoria">
+                            <p>Consultoria Técnica</p>
+                        </div>
+                    </div>
+                    <div class="galeria-nav">
+                        <button class="prev-btn">❮ Anterior</button>
+                        <button class="next-btn">Próximo ❯</button>
+                    </div>
+                </div>
+
+                <!-- Blocos de Conteúdo -->
+                <div class="content-blocks">
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%234CAF50' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EAtendimento%3C/text%3E%3C/svg%3E" alt="Atendimento">
+                        <h4>Atendimento Rápido</h4>
+                        <p>Atendemos com agilidade e eficiência, solucionando seus problemas técnicos em prazos reduzidos.</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%232196F3' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EPreços%3C/text%3E%3C/svg%3E" alt="Preços">
+                        <h4>Preços Competitivos</h4>
+                        <p>Oferecemos as melhores relações custo-benefício do mercado em montagem e manutenção.</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%23FF9800' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EGarantia%3C/text%3E%3C/svg%3E" alt="Garantia">
+                        <h4>Garantia Completa</h4>
+                        <p>Todos os nossos serviços possuem garantia de 12 meses contra defeitos de fabricação.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Empresa -->
+        <section class="tab-content" id="empresa">
+            <div class="container">
+                <h2>Sobre Nossa Empresa</h2>
+                <div class="content-blocks">
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%234CAF50' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EMissão%3C/text%3E%3C/svg%3E" alt="Missão">
+                        <h4>Nossa Missão</h4>
+                        <p>Proporcionar soluções tecnológicas de qualidade, oferecendo montagem profissional de computadores e serviços de manutenção com excelência e responsabilidade.</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%232196F3' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EVersão%3C/text%3E%3C/svg%3E" alt="Versão">
+                        <h4>Nossa Visão</h4>
+                        <p>Ser referência no mercado de montagem e manutenção de computadores, conhecida pela qualidade, inovação e satisfação do cliente.</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%23FF9800' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EValores%3C/text%3E%3C/svg%3E" alt="Valores">
+                        <h4>Nossos Valores</h4>
+                        <p>Comprometimento com qualidade, honestidade, respeito ao cliente e busca contínua por excelência técnica e inovação.</p>
+                    </div>
+                </div>
+                <div class="info-section">
+                    <h3>História da TechPC</h3>
+                    <p>Fundada em 2014, a TechPC nasceu da paixão por tecnologia e da necessidade de oferecer serviços de qualidade no mercado de montagem e manutenção de computadores. Ao longo dos anos, evoluímos constantemente, acompanhando as tendências tecnológicas e investindo em capacitação de nossa equipe.</p>
+                    <p>Hoje, atendemos centenas de clientes satisfeitos, desde usuários domésticos até empresas de grande porte, mantendo sempre o compromisso com a excelência e a satisfação do cliente.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Quem Somos -->
+        <section class="tab-content" id="quem-somos">
+            <div class="container">
+                <h2>Quem Somos</h2>
+                <p class="intro-text">Uma equipe de profissionais experientes e apaixonados por tecnologia</p>
+                
+                <div class="team-section">
+                    <div class="team-member">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect fill='%234CAF50' width='200' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='20' font-weight='bold'%3EAR%3C/text%3E%3C/svg%3E" alt="Allan">
+                        <h4>Allan Lavorat</h4>
+                        <p>Fundador & Diretor Técnico</p>
+                        <p class="desc">Especialista em montagem de computadores high-end com mais de 10 anos de experiência.</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect fill='%232196F3' width='200' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='20' font-weight='bold'%3ETM%3C/text%3E%3C/svg%3E" alt="Técnico">
+                        <h4>Técnico Manutenção</h4>
+                        <p>Especialista em Manutenção</p>
+                        <p class="desc">Profissional certificado em manutenção preventiva e corretiva de computadores.</p>
+                    </div>
+                    <div class="team-member">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 200'%3E%3Crect fill='%23FF9800' width='200' height='200'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='20' font-weight='bold'%3EAT%3C/text%3E%3C/svg%3E" alt="Atendimento">
+                        <h4>Equipe Atendimento</h4>
+                        <p>Gestora de Clientes</p>
+                        <p class="desc">Dedicada a garantir a melhor experiência de atendimento para cada cliente.</p>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>Nossos Diferenciais</h3>
+                    <ul class="lista-itens">
+                        <li>✓ Equipe altamente qualificada e atualizada</li>
+                        <li>✓ Certificações em marcas reconhecidas</li>
+                        <li>✓ Uso de equipamentos de diagnóstico de ponta</li>
+                        <li>✓ Atendimento personalizado</li>
+                        <li>✓ Orçamento transparente e sem surpresas</li>
+                        <li>✓ Prazos cumpridos com exatidão</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Clientes -->
+        <section class="tab-content" id="clientes">
+            <div class="container">
+                <h2>Nossos Clientes</h2>
+                <p class="intro-text">Confiança de centenas de clientes satisfeitos em todo o país</p>
+                
+                <div class="stats">
+                    <div class="stat-box">
+                        <h3>500+</h3>
+                        <p>Clientes Atendidos</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>1000+</h3>
+                        <p>Computadores Montados</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>95%</h3>
+                        <p>Taxa de Satisfação</p>
+                    </div>
+                    <div class="stat-box">
+                        <h3>10+</h3>
+                        <p>Anos de Experiência</p>
+                    </div>
+                </div>
+
+                <div class="content-blocks">
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%234CAF50' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EEmpresa A%3C/text%3E%3C/svg%3E" alt="Empresa A">
+                        <h4>Empresa A - São Paulo</h4>
+                        <p>"Excelente atendimento! Montou nosso servidor com precisão e qualidade impecável."</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%232196F3' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EEmpresa B%3C/text%3E%3C/svg%3E" alt="Empresa B">
+                        <h4>Empresa B - Rio de Janeiro</h4>
+                        <p>"Profissionais competentes. Resolveram nosso problema em tempo recorde."</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%23FF9800' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='16' font-weight='bold'%3EEmpresa C%3C/text%3E%3C/svg%3E" alt="Empresa C">
+                        <h4>Empresa C - Minas Gerais</h4>
+                        <p>"Serviço de manutenção impeccável. Recomendamos fortemente!"</p>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>Tipos de Clientes que Atendemos</h3>
+                    <ul class="lista-itens">
+                        <li>✓ Usuários Domésticos</li>
+                        <li>✓ Pequenas e Médias Empresas</li>
+                        <li>✓ Grandes Corporações</li>
+                        <li>✓ Órgãos Públicos</li>
+                        <li>✓ Instituições Educacionais</li>
+                        <li>✓ Lan Houses e Estúdios</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trabalhe Conosco -->
+        <section class="tab-content" id="trabalhe">
+            <div class="container">
+                <h2>Trabalhe Conosco</h2>
+                <p class="intro-text">Junte-se a nossa equipe de profissionais apaixonados por tecnologia</p>
+                
+                <div class="content-blocks">
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%234CAF50' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='14' font-weight='bold'%3ETécnico Montagem%3C/text%3E%3C/svg%3E" alt="Técnico">
+                        <h4>Técnico de Montagem</h4>
+                        <p><strong>Requisitos:</strong> Experiência com hardware, conhecimento de componentes e montagem profissional.</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%232196F3' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='14' font-weight='bold'%3ETécnico Manutenção%3C/text%3E%3C/svg%3E" alt="Manutenção">
+                        <h4>Técnico de Manutenção</h4>
+                        <p><strong>Requisitos:</strong> Certificações, experiência em diagnóstico de problemas e soluções práticas.</p>
+                    </div>
+                    <div class="bloco">
+                        <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 150'%3E%3Crect fill='%23FF9800' width='200' height='150'/%3E%3Ctext x='50%' y='50%' dominant-baseline='middle' text-anchor='middle' fill='white' font-size='14' font-weight='bold'%3EAtendimento%3C/text%3E%3C/svg%3E" alt="Atendimento">
+                        <h4>Atendimento ao Cliente</h4>
+                        <p><strong>Requisitos:</strong> Excelente comunicação, conhecimento técnico básico e empatia com clientes.</p>
+                    </div>
+                </div>
+
+                <div class="info-section">
+                    <h3>Por que Trabalhar Conosco?</h3>
+                    <ul class="lista-itens">
+                        <li>✓ Ambiente de trabalho acolhedor e profissional</li>
+                        <li>✓ Oportunidades de capacitação contínua</li>
+                        <li>✓ Remuneração competitiva</li>
+                        <li>✓ Benefícios atrativos</li>
+                        <li>✓ Carreira em crescimento constante</li>
+                        <li>✓ Equipe colaborativa e engajada</li>
+                    </ul>
+                </div>
+
+                <div class="form-section">
+                    <h3>Envie seu Currículo</h3>
+                    <form id="curriculo-form" class="form">
+                        <input type="text" placeholder="Seu Nome" required>
+                        <input type="email" placeholder="Seu Email" required>
+                        <input type="tel" placeholder="Seu Telefone" required>
+                        <textarea placeholder="Mensagem (opcional)" rows="5"></textarea>
+                        <button type="submit" class="submit-btn">Enviar Candidatura</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+
+        <!-- Fale Conosco -->
+        <section class="tab-content" id="contato">
+            <div class="container">
+                <h2>Fale Conosco</h2>
+                <p class="intro-text">Estamos aqui para ouvir você e ajudar com suas necessidades</p>
+                
+                <div class="contact-info">
+                    <div class="info-item">
+                        <h4>📍 Endereço</h4>
+                        <p>Rua da Tecnologia, 123<br>São Paulo - SP<br>CEP: 01000-000</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>📞 Telefone</h4>
+                        <p>(11) 99999-8888<br>(11) 3333-4444</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>✉️ Email</h4>
+                        <p>contato@techpc.com.br<br>suporte@techpc.com.br</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>🕐 Horário de Atendimento</h4>
+                        <p>Segunda a Sexta: 9h às 18h<br>Sábado: 9h às 14h<br>Domingo: Fechado</p>
+                    </div>
+                </div>
+
+                <div class="form-section">
+                    <h3>Envie uma Mensagem</h3>
+                    <form id="contato-form" class="form">
+                        <input type="text" placeholder="Seu Nome" required>
+                        <input type="email" placeholder="Seu Email" required>
+                        <input type="text" placeholder="Assunto" required>
+                        <textarea placeholder="Sua Mensagem" rows="8" required></textarea>
+                        <button type="submit" class="submit-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Rodapé -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-section">
+                <h4>TechPC</h4>
+                <p>Especialistas em montagem e manutenção de computadores desde 2014.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Navegação Rápida</h4>
+                <ul>
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#">Empresa</a></li>
+                    <li><a href="#">Quem Somos</a></li>
+                    <li><a href="#">Clientes</a></li>
+                    <li><a href="#">Trabalhe Conosco</a></li>
+                    <li><a href="#">Fale Conosco</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Redes Sociais</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Instagram</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">WhatsApp</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Serviços</h4>
+                <ul>
+                    <li><a href="#">Montagem de PCs</a></li>
+                    <li><a href="#">Manutenção</a></li>
+                    <li><a href="#">Upgrades</a></li>
+                    <li><a href="#">Consultoria</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 TechPC - Todos os direitos reservados. | Desenvolvido por Allan Lavorat | Política de Privacidade | Termos de Uso</p>
+            <p>Versão 1.0 | Atualizado em 2024</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
